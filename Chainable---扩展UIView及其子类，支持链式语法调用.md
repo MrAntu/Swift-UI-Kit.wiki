@@ -1,6 +1,6 @@
 # Chainable - 扩展UIView及其子类，支持链式语法调用
 
-[demo地址](https://github.com/weiweilidd01/Chainable)
+[demo地址](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos/Chainable)
 
 目前支持UIView中所有常见的子类，将其可写属性添加链式语法。
 支持的UIView及其子类有：
