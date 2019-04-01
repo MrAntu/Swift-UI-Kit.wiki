@@ -1,5 +1,5 @@
 
-[demo下载地址](https://github.com/weiweilidd01/MagicTextField)
+[demo下载地址](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 #### 1.效果图
 
 <img src="https://upload-images.jianshu.io/upload_images/2026287-a251d2d86e85276e.gif?imageMogr2/auto-orient/strip" width=300 height=500 />
