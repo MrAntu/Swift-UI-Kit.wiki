@@ -1,6 +1,6 @@
 # DDCustomCamera
 
-[demo地址](https://github.com/weiweilidd01/DDCustomCameraDemo)
+[demo地址](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 
 ####  DDCustomCamera和DDPhotoPicker合成一个组件DDCustomCamera
 
