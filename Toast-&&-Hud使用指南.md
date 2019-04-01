@@ -1,5 +1,5 @@
 
-[更多使用demo地址](https://github.com/weiweilidd01/ToastAndHudDemo.git)
+[更多使用demo地址](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 #### 1.集成：DDKit
 
 #### 2.Toast基本使用
