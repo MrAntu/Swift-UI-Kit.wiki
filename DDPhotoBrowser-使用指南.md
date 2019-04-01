@@ -1,5 +1,5 @@
 
-[更多方法使用参考demo](https://github.com/weiweilidd01/DDPhotoBrowser)
+[更多方法使用参考demo](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 
 #### 1.使用方式, pod DDKit
 
