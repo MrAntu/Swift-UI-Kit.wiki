@@ -1,4 +1,4 @@
-[更多功能，参照demo](https://github.com/weiweilidd01/EmptyDataView.git)
+[更多功能，参照demo](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 
 #### 1.基本使用
 *  1.注册EmptydataSources， 在实际使用中，在AppdDelegate中提前注册好
