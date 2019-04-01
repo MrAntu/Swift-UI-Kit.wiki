@@ -27,5 +27,3 @@
     public var cityDatas: [String: [String]]? 
 
 ```
-
-#### 2.目前组件只支持push，不支持present，UI设计未出present图。若有其他问题，请直接联系
