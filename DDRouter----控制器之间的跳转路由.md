@@ -162,7 +162,7 @@ let kRouterTestViewController = "TestSDK.TestViewController"
     }
 ```
 
-#### 6.[查看demo更多场景使用](https://github.com/weiweilidd01/DDRouter.git)
+#### 6.[查看demo更多场景使用](https://github.com/MrAntu/Swift-UI-Kit/tree/master/Demos)
 
 #### 7.集成，已经上传至DDKit
 
